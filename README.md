@@ -6,16 +6,17 @@ Most of my work involves modernizing enterprise applications with C#, .NET, Angu
 
 ## What I'm working on
 
-- [Enterprise GenAI Gateway](https://github.com/BersaneV/enterprise-genai-gateway) — Exploring how agents can work together and when they should pause for human approval.
-- [GenAI Docs Assistant](https://github.com/BersaneV/genai-docs-assistant) — Testing how well a .NET and Angular app finds the right sources for a question.
-- [Harmony](https://github.com/BersaneV/Harmony) — Building a desktop app for voice, chat and screen sharing with Rust, Tauri and WebRTC.
+- [Enterprise GenAI Gateway](https://github.com/BersaneV/enterprise-genai-gateway) — A multi-agent system that reviews documents for compliance and pauses for human approval before opening a ticket.
+- [GenAI Docs Assistant](https://github.com/BersaneV/genai-docs-assistant) — A .NET and Angular app for asking questions about documents and comparing retrieval strategies.
+- [Harmony](https://github.com/BersaneV/Harmony) — A desktop app for voice, chat and screen sharing with Rust, Tauri and WebRTC.
 
 ## Technologies
 
 - **Languages** — C#, TypeScript, Python, Rust, SQL
-- **Frameworks** — .NET, ASP.NET Core, Angular, React, Tauri
+- **Backend** — .NET, ASP.NET Core, REST APIs
+- **Frontend** — Angular, React, Tauri
 - **Applied AI** — RAG, MCP, Strands Agents, Ollama
-- **Infrastructure** — Docker, Kubernetes, OCI, GitHub Actions
+- **Cloud & DevOps** — OCI, Kubernetes, Docker, GitHub Actions
 
 ## Certifications
 
