@@ -18,7 +18,6 @@ I modernize enterprise applications with C#/.NET and Angular. I use AI agents to
 
 ## Featured projects
 
-
 ### [Enterprise GenAI Gateway](https://github.com/BersaneV/enterprise-genai-gateway)
 
 <img width="650" alt="Enterprise GenAI Gateway project preview" src="https://raw.githubusercontent.com/BersaneV/enterprise-genai-gateway/main/docs/review-flow.png">
@@ -29,15 +28,21 @@ A Python supervisor coordinates research, compliance analysis and writing with S
 
 <img width="650" alt="genai-docs-assistant project preview" src="https://raw.githubusercontent.com/BersaneV/genai-docs-assistant/main/docs/screenshots/ask.png">
 
-A document Q&A application with .NET, Angular, Ollama and 250 automated tests. I evaluated retrieval, citations and refusals on 36 questions. In a separate [100-question experiment](https://github.com/BersaneV/genai-docs-assistant/tree/main/data/extended), reducing the chunk size increased retrieval hits but hurt correct refusals.
+I built a document Q&A app with .NET 8, Angular and Ollama, backed by [222 .NET and 38 Angular tests](https://github.com/BersaneV/genai-docs-assistant/actions/runs/49344072230). I compared three embedding providers across vector, hybrid and diversity-based retrieval. I used 36 questions for calibration and 64 for evaluation.
+
+**Qwen3 hybrid ranked the expected document first for 53 of 54 answerable questions** and abstained on all 10 unrelated questions. Reranking for diversity did not improve the aggregate scores. In a separate check on a subset, Granite cited the expected document and included the target fact in 11 of 12 answers attempted. One question retrieved no context.
+
+[Compare all nine configurations](https://github.com/BersaneV/genai-docs-assistant/blob/main/data/extended/RETRIEVAL.md) · [Inspect the citations](https://github.com/BersaneV/genai-docs-assistant/blob/main/data/extended/citations.json)
 
 ### [Harmony](https://github.com/BersaneV/Harmony)
 
 <img width="650" alt="Harmony project preview" src="https://raw.githubusercontent.com/BersaneV/Harmony/main/docs/evidence/client-0.png">
 
-Voice, chat and peer-to-peer screen sharing built with Rust, Tauri, React and WebRTC.
+I built voice, chat and screen sharing with Rust, Tauri, React and WebRTC. In an [eight-client Linux CI test](https://github.com/BersaneV/Harmony/actions/runs/49347332172) with generated media, seven viewers displayed **13.53–15.00 FPS at 720p** against a 15 FPS target. No frozen intervals or failed audio checks were recorded. The Windows build, installation and removal passed separately.
 
-[Eight-client WebRTC trial](https://github.com/BersaneV/Harmony/blob/main/docs/EXE-WAN-0.4.2.md) · [Gateway walkthrough](https://github.com/BersaneV/enterprise-genai-gateway/blob/main/docs/review-demo.mp4)
+On macOS, the generated-device run passed 391 checks. The eight-process WebAudio trials failed the audio threshold at both 1 and 4 Mb/s per viewer. I tracked CPU, memory and playback separately to investigate the difference.
+
+[Watch the Windows test overview](https://bersanev.github.io/?lang=en#harmony) · [Review the measurements](https://github.com/BersaneV/Harmony/blob/main/docs/CAPACITY-PROFILES.md)
 
 ## Engineering principles
 
