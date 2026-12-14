@@ -5,6 +5,8 @@
 
 I modernize enterprise applications with C#/.NET and Angular. I use AI agents to plan changes, implement them and test the results. I define acceptance criteria, review the code and check that the tests catch regressions.
 
+[Portfólio em português](https://bersanev.github.io/) · [Portfolio in English](https://bersanev.github.io/?lang=en)
+
 ## What I build
 
 | Area | Focus |
@@ -27,11 +29,11 @@ A Python supervisor coordinates research, compliance analysis and writing with S
 
 <img width="650" alt="genai-docs-assistant project preview" src="https://raw.githubusercontent.com/BersaneV/genai-docs-assistant/main/docs/screenshots/ask.png">
 
-A document Q&A application with .NET, Angular, Ollama and 250 automated tests. I evaluated retrieval, citations and refusals on 36 questions.
+A document Q&A application with .NET, Angular, Ollama and 250 automated tests. I evaluated retrieval, citations and refusals on 36 questions. In a separate [100-question experiment](https://github.com/BersaneV/genai-docs-assistant/tree/main/data/extended), reducing the chunk size increased retrieval hits but hurt correct refusals.
 
 ### [Harmony](https://github.com/BersaneV/Harmony)
 
-<img width="650" alt="Harmony project preview" src="https://raw.githubusercontent.com/BersaneV/Harmony/main/docs/evidence/exe-wan-0.4.2-20261115.png">
+<img width="650" alt="Harmony project preview" src="https://raw.githubusercontent.com/BersaneV/Harmony/main/docs/evidence/client-0.png">
 
 Voice, chat and peer-to-peer screen sharing built with Rust, Tauri, React and WebRTC.
 
