@@ -7,6 +7,12 @@ I modernize enterprise applications with C#/.NET and Angular. I use AI agents to
 
 [Portfólio em português](https://bersanev.github.io/) · [Portfolio in English](https://bersanev.github.io/?lang=en)
 
+### [Explore the AI playground →](https://bersanev.github.io/playground/?lang=en)
+
+Compare retrieval across three embedding providers, inspect the top passages and examine a false refusal. The playground replays 22 recorded cases and simulates a human approval decision. No account or API key is required.
+
+[Architecture decisions](https://bersanev.github.io/engineering/?lang=en) · [Benchmarks](https://bersanev.github.io/research/?lang=en) · [Engineering notes](https://bersanev.github.io/articles/?lang=en)
+
 ## What I build
 
 | Area | Focus |
@@ -20,11 +26,17 @@ I modernize enterprise applications with C#/.NET and Angular. I use AI agents to
 
 ### [Enterprise GenAI Gateway](https://github.com/BersaneV/enterprise-genai-gateway)
 
+[Case study · How a human decision controls ticket creation](https://bersanev.github.io/projects/enterprise-genai-gateway/?lang=en)
+
 <img width="650" alt="Enterprise GenAI Gateway project preview" src="https://raw.githubusercontent.com/BersaneV/enterprise-genai-gateway/main/docs/review-flow.png">
 
 A Python supervisor coordinates research, compliance analysis and writing with Strands Agents. Two MCP servers expose tools. Creating a ticket requires human approval. Explore the [model routing implementation](https://github.com/BersaneV/enterprise-genai-gateway/blob/23cedc73d474762e8f644d0c4ebea92baa4d4ff5/src/genai_platform/application/routing.py) on the development branch.
 
+[Development snapshot: token counts and cache timings](https://github.com/BersaneV/enterprise-genai-gateway/blob/f58a48493ff4ae378f6025b634d4389058f84126/evals/reports/slice-05b/cache-demo.md)
+
 ### [genai-docs-assistant](https://github.com/BersaneV/genai-docs-assistant)
+
+[Case study · How I measured retrieval and citation quality](https://bersanev.github.io/projects/genai-docs-assistant/?lang=en)
 
 <img width="650" alt="genai-docs-assistant project preview" src="https://raw.githubusercontent.com/BersaneV/genai-docs-assistant/main/docs/screenshots/ask.png">
 
@@ -36,13 +48,15 @@ I built a document Q&A app with .NET 8, Angular and Ollama, backed by [222 .NET 
 
 ### [Harmony](https://github.com/BersaneV/Harmony)
 
+[Case study · Why received FPS and displayed FPS differ](https://bersanev.github.io/projects/harmony/?lang=en)
+
 <img width="650" alt="Harmony project preview" src="https://raw.githubusercontent.com/BersaneV/Harmony/main/docs/evidence/client-0.png">
 
 I built voice, chat and screen sharing with Rust, Tauri, React and WebRTC. In an [eight-client Linux CI test](https://github.com/BersaneV/Harmony/actions/runs/49347332172) with generated media, seven viewers displayed **13.53–15.00 FPS at 720p** against a 15 FPS target. No frozen intervals or failed audio checks were recorded. The Windows build, installation and removal passed separately.
 
 On macOS, the generated-device run passed 391 checks. The eight-process WebAudio trials failed the audio threshold at both 1 and 4 Mb/s per viewer. I tracked CPU, memory and playback separately to investigate the difference.
 
-[Watch the Windows test overview](https://bersanev.github.io/?lang=en#harmony) · [Review the measurements](https://github.com/BersaneV/Harmony/blob/main/docs/CAPACITY-PROFILES.md)
+[Watch the Windows test overview](https://bersanev.github.io/projects/harmony/?lang=en) · [Review the measurements](https://github.com/BersaneV/Harmony/blob/main/docs/CAPACITY-PROFILES.md)
 
 ## Engineering principles
 
